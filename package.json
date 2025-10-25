@@ -1,0 +1,1 @@
+{"name":"nft-marketplace","version":"1.0.0","type":"module","devDependencies":{"@nomicfoundation/hardhat-ethers":"^4.0.2","@openzeppelin/contracts":"^5.4.0","dotenv":"^17.2.3","ethers":"^5.8.0","hardhat":"^3.0.7"}}
